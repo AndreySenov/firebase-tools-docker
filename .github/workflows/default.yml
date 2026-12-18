@@ -11,7 +11,7 @@ on:
 
 env:
   REPOSITORY: andreysenov/firebase-tools
-  VERSION: 16.0.0
+  VERSION: 16.0.1
 
 jobs:
   firebase-tools:
@@ -27,14 +27,14 @@ jobs:
             platforms: 'linux/amd64,linux/arm64',
           },
           {
-            dockerfile: Dockerfile.node22,
-            node: node-22,
+            dockerfile: Dockerfile.node24,
+            node: node-24,
             os: slim,
             platforms: 'linux/amd64,linux/arm64',
           },
           {
-            dockerfile: Dockerfile.node20,
-            node: node-20,
+            dockerfile: Dockerfile.node22,
+            node: node-22,
             os: slim,
             platforms: 'linux/amd64,linux/arm64',
           }
